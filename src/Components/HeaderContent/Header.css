@@ -1,0 +1,208 @@
+/* Ensure the body takes up full height and has no margin */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Play:wght@400;700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap');
+*{
+  font-family:  "Kanit", serif;
+}
+
+html,body{scroll-behavior: smooth;
+
+}
+
+body::-webkit-scrollbar{
+  width: 10px;
+}
+body::-webkit-scrollbar-track{
+  
+  background-color:#3D550C;
+  
+}
+body::-webkit-scrollbar-thumb{
+  
+  background-color:rgb(31, 155, 130);
+  border-radius: 10px;
+  
+}
+
+.header-outer{
+  position: sticky;
+  top: 0;
+}
+
+.back-to-top-outer{
+  width: 50px;
+  height: 50px;
+  background-color: #e67e22;
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  border-radius: 3px;
+  box-shadow: 2px 2px 4px #2980b9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ 
+
+}
+
+.back-to-top-outer a{
+  text-decoration: none;
+  width: 50px;
+  height: 50px;
+  display: inherit;
+  justify-content: inherit;
+  align-items: inherit;
+}
+/* Sticky header with shadow */
+.header-outer {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+/*navbar*/
+/* src/components/HeaderContent/Header.css */
+
+.bg-darkblue {
+  background-color: rgb(33, 140, 116)!important; /* Dark Blue */
+}
+
+.custom-navbar {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  transition: all 0.4s ease;
+  z-index: 1050; /* Above other content */
+}
+
+.custom-brand {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color:black!important; /* Gold */
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.custom-link {
+  font-size: 1.05rem;
+  padding: 8px 14px;
+  transition: color 0.3s ease;
+}
+
+.custom-link:hover,
+.dropdown-item:hover {
+  color:rgb(236, 210, 62)!important;
+  text-decoration: underline;
+}
+
+.custom-search {
+  width: 200px;
+  transition: width 0.4s ease;
+}
+
+.custom-search:focus {
+  width: 280px;
+  box-shadow:rgb(29, 110, 94);
+  border-color:rgb(29, 110, 94);
+}
+
+/* Animate Navbar on load */
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-navbar {
+  animation: slideDown 0.6s ease-in-out;
+}
+
+
+.header-container {
+  height: 100vh; /* Replace with your own image */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.overlay {
+  text-align: center;
+  margin-top: 20%;
+  background-color: #109790;
+  padding: 20px;
+  border-radius: 10px;
+  color:rgb(22, 160, 133);
+  width: fit-content;
+  margin-left: auto;
+  margin-right:auto;
+}
+
+
+
+
+
+
+
+  
+  /* Ensure full-width container */
+  .mdb-container-fluid {
+    width: 100%;
+    max-width: 100%;
+  
+  }
+  
+  /* Add padding to the body so the navbar doesn't overlap content */
+  
+  /* Navbar fixed at the top */
+  .navbar-custom {
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color:  (226, 114, 91);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* Customize navbar links */
+  .navbar-custom .navbar-nav .nav-link {
+    font-size: 1rem;
+    color: #555;
+    margin-right: 1rem;
+    transition: color 0.3s ease;
+  }
+  
+  .navbar-custom .navbar-nav .nav-link:hover {
+    color: rgb(29, 110, 94);
+  }
+  
+  /* Styling the search input and button */
+  .navbar-custom .input-group {
+    max-width: 300px;
+  }
+  
+  .navbar-custom .form-control {
+    border-radius: 25px;
+  }
+  
+  .navbar-custom .btn-outline {
+    border-radius: 25px;
+    font-size: 0.9rem;
+    color: #007bff;
+    transition: background-color 0.3s ease;
+  }
+  
+  .navbar-custom .btn-outline:hover {
+    background-color: #007bff;
+   color:white;
+  }

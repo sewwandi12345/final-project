@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dumbara Travel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Your other meta tags / links -->
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- Stripe Buy Button web component (load only once) -->
+    <script async src="https://js.stripe.com/v3/buy-button.js"></script>
+  </body>
+</html>
+<script>
+  // Initialize Stripe Buy Button
+  if (window.StripeBuyButton) {
+    window.StripeBuyButton.init({
+      publishableKey: 'pk_test_12345', // Replace with your actual publishable key
+      // Additional configuration options can go here
+    });
+  }

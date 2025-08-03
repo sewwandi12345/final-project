@@ -1,0 +1,72 @@
+.navbar-brand {
+  letter-spacing: 1.5px;
+  color: #ffc107 !important; /* Bootstrap warning color for brand */
+}
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+  color: #ffc107 !important;
+  text-decoration: underline;
+}
+
+.search-input {
+  border-radius: 20px;
+  transition: box-shadow 0.3s ease;
+}
+
+.search-input:focus {
+  box-shadow: 0 0 8px #ffc107;
+  border-color: #ffc107;
+  outline: none;
+}
+
+.search-results {
+  top: 100%;
+  width: 100%;
+  max-height: 250px;
+  overflow-y: auto;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  border-radius: 0 0 10px 10px;
+  background-color: #fff;
+  z-index: 1100;
+}
+
+.search-results li {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  color: #333;
+}
+
+.search-results li:hover,
+.search-results li:focus {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.btn-warning {
+  border-radius: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-warning:hover,
+.btn-warning:focus {
+  background-color: #e0a800;
+  color: #fff;
+  box-shadow: 0 0 8px #e0a800;
+}
+
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}

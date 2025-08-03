@@ -1,0 +1,87 @@
+/* Payment Form Container */
+.payment-form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 3rem 2rem;
+  position: relative;
+  z-index: 10;
+}
+
+/* Payment Form Box */
+.payment-form {
+  background: #fff;
+  padding: 2rem;
+  border: 2px solid #3e64ff;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+/* Payment Form Heading */
+.payment-form h2 {
+  color: #3e64ff;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Payment Form Price Info */
+.payment-form p {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+  color: #333;
+}
+
+/* Input Fields */
+.payment-form input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+/* Submit Button */
+.payment-form button[type="submit"] {
+  width: 100%;
+  background-color: #3e64ff;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.payment-form button[type="submit"]:hover {
+  background-color: #1c3faa;
+}
+
+/* Close Button */
+.close-button {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  background: crimson;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-weight: bold;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .payment-form {
+    padding: 1.5rem;
+    max-width: 95%;
+  }
+}

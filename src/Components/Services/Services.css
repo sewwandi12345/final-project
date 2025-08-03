@@ -1,0 +1,108 @@
+/* General Section Styling */
+.services-section {
+  padding: 4rem 1rem;
+  background: #f2f7f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header Styling */
+.services-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.services-title {
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #1a3c34;
+}
+
+.services-description {
+  font-size: 1rem;
+  color: #444;
+  max-width: 720px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Grid Layout */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 2rem;
+}
+
+/* Card Styling */
+.service-card {
+  position: relative;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Image Styling */
+.service-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+  border-radius: 20px 20px 0 0;
+  transition: transform 0.3s ease;
+}
+
+/* Content */
+.service-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  padding: 1rem 1rem 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #0b3d2e;
+}
+
+.service-text {
+  padding: 0 1rem 1.5rem;
+  font-size: 0.95rem;
+  color: #555;
+  flex-grow: 1;
+  line-height: 1.5;
+}
+
+/* Hover Effects */
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.service-card:hover .service-image {
+  transform: scale(1.05);
+}
+
+/* Optional Overlay (on hover) */
+.service-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom right, rgba(0,0,0,0.05), rgba(0,0,0,0.1));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.service-card:hover::after {
+  opacity: 1;
+}
